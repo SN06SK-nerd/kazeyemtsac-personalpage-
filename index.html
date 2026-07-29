@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaze Yemtsa Coeurcy — Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #0284c7; --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; --border: #334155; }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+        a { color: var(--accent); text-decoration: none; }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+        
+        .navbar { position: sticky; top: 0; background: rgba(15,23,42,0.9); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); z-index: 100; }
+        .nav-container { max-width: 900px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; }
+        .logo { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.2rem; }
+        .nav-links { display: flex; gap: 18px; }
+        .nav-links a { color: var(--muted); font-size: 0.9rem; }
+        .nav-links a:hover { color: var(--text); }
+        
+        .hero { text-align: center; padding: 60px 20px 40px; border-bottom: 1px solid var(--border); }
+        .hero img { width: 130px; height: 130px; border-radius: 50%; border: 3px solid var(--primary); object-fit: cover; margin-bottom: 15px; }
+        .badge { background: rgba(56,189,248,0.1); color: var(--accent); border: 1px solid var(--accent); padding: 2px 10px; border-radius: 20px; font-size: 0.8rem; }
+        h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
+        .hero h1 { font-size: 2.2rem; margin: 10px 0 5px; }
+        .subtext { color: var(--muted); max-width: 550px; margin: 0 auto 20px; font-size: 0.95rem; }
+        .btn { display: inline-block; padding: 10px 20px; background: var(--primary); color: #fff; border-radius: 6px; font-weight: 600; margin: 5px; }
+        .btn-alt { background: var(--card); border: 1px solid var(--border); color: var(--text); }
+        
+        .section { padding: 50px 0; border-bottom: 1px solid var(--border); }
+        .section-title { font-size: 1.6rem; text-align: center; margin-bottom: 25px; color: var(--accent); }
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .card { background: var(--card); border: 1px solid var(--border); padding: 20px; border-radius: 10px; }
+        
+        .timeline-item { border-left: 3px solid var(--accent); padding-left: 15px; margin-bottom: 15px; }
+        .year { font-size: 0.8rem; color: var(--accent); font-weight: 700; }
+        
+        .contact-box { background: var(--card); border: 1px solid var(--border); padding: 30px; border-radius: 12px; text-align: center; }
+        .links { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin-top: 15px; }
+        .link-btn { background: var(--bg); border: 1px solid var(--border); padding: 8px 16px; border-radius: 6px; }
+        
+        footer { padding: 20px 0; text-align: center; color: var(--muted); font-size: 0.85rem; }
+        @media (max-width: 600px) { .nav-links { display: none; } }
+    </style>
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">🚀 KYC</a>
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#ambitions">Ambitions</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <img src="nerdify.jpg" alt="Kaze Yemtsa Coeurcy">
+        <div><span class="badge">Open Dreams Academy 2026</span></div>
+        <h1>KAZE YEMTSA COEURCY</h1>
+        <p class="subtext">Student at Open Dreams • GBHS Emana • Future AeroThermoDynamics Engineer & Space Pioneer</p>
+        <a href="#ambitions" class="btn">My Vision</a>
+        <a href="#contact" class="btn btn-alt">Contact Me</a>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">Greetings & Mission</h2>
+            <div class="card">
+                <p>I'm Kaze Yemtsa Coeurcy, passionate about STEM, Astronautics, and Thermal Engineering. Currently learning HTML, CSS, and Git at Open Dreams Summer Academy to build software and model aerospace systems.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Educational Journey</h2>
+            <div class="card">
+                <div class="timeline-item">
+                    <span class="year">2021 — 2027</span>
+                    <h3>GBHS Emana</h3>
+                    <p>Foundational and Advanced STEM studies focusing on prerequisites for Engineering.</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">Graduated 2020</span>
+                    <h3>GSB CITOYENS</h3>
+                    <p>Primary educational certification (FSLC).</p>
+                </div>
+                <div class="timeline-item">
+                    <span class="year">Foundation</span>
+                    <h3>PENAP Education</h3>
+                    <p>Early academic grounding.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ambitions" class="section">
+        <div class="container">
+            <h2 class="section-title">What's Next For Me</h2>
+            <div class="card">
+                <h3>Pioneering AeroThermoDynamics</h3>
+                <p>I intend to major in Aerospace Engineering to construct rockets and monitor thermal properties in fluid systems. I want to derive the formulas, not just use them.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-box">
+                <h2>Say Hello</h2>
+                <p>Feel free to reach out via email or social links!</p>
+                <div class="links">
+                    <a href="https://sannelynorman@gmail.com" class="link-btn">📧 Email</a>
+                    <a href="https://github.com/SN06SK-nerd" target="_blank" class="link-btn">🐙 GitHub</a>
+                    <a href="https://cm.linkedin.com/in/yemtsa-kaze-7769a3382" target="_blank" class="link-btn">💼 LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made by <strong><del>Sannely Norman</del> Kaze Yemtsa Coeurcy</strong> at ODSA 2026 Batch Of Legacy💙</p>
+    </footer>
+
+</body>
+</html>
